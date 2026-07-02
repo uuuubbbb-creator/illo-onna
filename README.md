@@ -1,5 +1,7 @@
 # 일로온나(JOB-ON-NA) — 부울경 청년의 선택을 돕는 커리어·자산 통합 플랫폼
 
+📌 **정식 프로젝트명**: (수상) 부산 인구활력 정책 아이디어 공모전_부울경 청년의 선택을 돕는 커리어·자산 통합 플랫폼
+
 > 팀 부산갈매기 | 2026 부산 인구활력 정책 아이디어 공모전
   (2026.07.10, 우수상)
 
@@ -233,11 +235,12 @@ FastAPI로 세 개의 정적 페이지를 라우팅하고, `/api/match`·`/api/s
 
 ## Appendix — 프로젝트 산출물
 
-- 제안서(PDF): `부산 인구정책 공모_초광역 혁신성장 기반 확충_부산갈매기.pdf`
-- 백엔드: `main (2).py` (FastAPI — 번아웃 매칭/자산 시뮬레이션/기업 검색/AI 코칭 API)
-- 프론트엔드: `career (1).html`(통합 서비스), `illo_service_page (1).html`(소개 페이지), `young_busan_index_updated.html`(정책 인덱스), `WN.js`
-- 활용 데이터: `final_merged_updatereal (1).csv`, `worknet_smlgnt_master_with_wage.csv` 등
+- 제안서(PDF/HWPX): [`docs/제안서.pdf`](./docs/제안서.pdf)
+- 백엔드: [`main.py`](./main.py) (FastAPI — 번아웃 매칭/자산 시뮬레이션/기업 검색/AI 코칭 API)
+- 프론트엔드: [`career.html`](./career.html)(통합 서비스), [`illo_service_page.html`](./illo_service_page.html)(소개 페이지), [`young_busan_index_updated.html`](./young_busan_index_updated.html)(정책 인덱스), [`WN.js`](./WN.js)
+- 활용 데이터: [`final_merged_updatereal.csv`](./final_merged_updatereal.csv) 등
 - 배포: Render (상단 메뉴 - 일자리 - 일로온나) · 시연 영상: youtu.be/jrbwZdR55xs
+- 로컬 실행 방법: [SETUP.md](./SETUP.md) 참고
 
 ---
 
