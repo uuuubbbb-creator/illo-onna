@@ -192,8 +192,6 @@ async def run_simulate_endpoint(req: SimulationRequest):
 
 # 5. Service Design — 새 정책이 아니라 기존 자원의 재구조화
 
-[📷 최종 결과물 — Render 배포 페이지(상단 메뉴 - 일자리 - 일로온나) / 시연 영상]
-
 일로온나는 새로운 정책 예산을 요구하지 않습니다. **부산일자리정보망**의 채용 데이터, **부산청년플랫폼**의 정책 정보, **부산인마음**의 심리 지원 자원, **워크넷**의 공공 채용 API를 청년의 의사결정 시점에 통합 제공함으로써, 별도의 예산 확대 없이도 정책의 도달률과 활용도를 높이는 것이 운영 전략의 핵심입니다.
 
 ```python
@@ -235,14 +233,12 @@ FastAPI로 세 개의 정적 페이지를 라우팅하고, `/api/match`·`/api/s
 
 ## Appendix — 프로젝트 산출물
 
-- 제안서(PDF/HWPX): [`docs/제안서.pdf`](./docs/제안서.pdf)
-- 백엔드: [`main.py`](./main.py) (FastAPI — 번아웃 매칭/자산 시뮬레이션/기업 검색/AI 코칭 API)
-- 프론트엔드: [`career.html`](./career.html)(통합 서비스), [`illo_service_page.html`](./illo_service_page.html)(소개 페이지), [`young_busan_index_updated.html`](./young_busan_index_updated.html)(정책 인덱스), [`WN.js`](./WN.js)
-- 활용 데이터: [`final_merged_updatereal.csv`](./final_merged_updatereal.csv) 등
-- 배포: Render (상단 메뉴 - 일자리 - 일로온나) · 시연 영상: youtu.be/jrbwZdR55xs
-- 로컬 실행 방법: [SETUP.md](./SETUP.md) 참고
+저장소는 **제안서 / 웹서비스** 두 폴더로 구성되어 있습니다.
 
----
-
-## 로컬 실행 방법
-기술 스택 및 설치/실행 가이드는 [SETUP.md](./SETUP.md)를 참고하세요.
+- 📄 [`제안서/제안서.pdf`](./제안서/제안서.pdf) (+ 원본 `제안서.hwpx`)
+- 🌐 [`웹서비스/`](./웹서비스)
+  - 백엔드: [`main.py`](./웹서비스/main.py) (FastAPI — 번아웃 매칭/자산 시뮬레이션/기업 검색/AI 코칭 API)
+  - 프론트엔드: [`career.html`](./웹서비스/career.html)(통합 서비스), [`illo_service_page.html`](./웹서비스/illo_service_page.html)(소개 페이지), [`young_busan_index_updated.html`](./웹서비스/young_busan_index_updated.html)(정책 인덱스), [`WN.js`](./웹서비스/WN.js)
+  - 활용 데이터: [`final_merged_updatereal.csv`](./웹서비스/final_merged_updatereal.csv) 등
+  - 로컬 실행 방법: [웹서비스/SETUP.md](./웹서비스/SETUP.md) 참고
+- 배포: [job-on-na-zn8x.onrender.com](https://job-on-na-zn8x.onrender.com/) (상단 메뉴 - 일자리 - 일로온나) · 시연 영상: [youtu.be/jrbwZdR55xs](https://youtu.be/jrbwZdR55xs)
